@@ -71,6 +71,12 @@
                 <div class="lp-user-name">{{ auth()->user()->name ?? 'Admin Masjid' }}</div>
                 <div class="lp-user-email">{{ auth()->user()->email ?? '' }}</div>
             </div>
+            <form method="POST" action="{{ route('logout') }}" style="margin-left:auto;flex-shrink:0;">
+                @csrf
+                <button type="submit" class="ba2-logout-btn" title="Keluar">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                </button>
+            </form>
         </div>
     </aside>
 
