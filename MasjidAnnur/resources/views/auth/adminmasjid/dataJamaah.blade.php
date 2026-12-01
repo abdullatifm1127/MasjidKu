@@ -77,6 +77,12 @@
                 <div class="ba2-user-name">{{ Auth::user()->name ?? 'Admin Masjid' }}</div>
                 <div class="ba2-user-email">{{ Auth::user()->email ?? 'admin@masjid.id' }}</div>
             </div>
+            <form method="POST" action="{{ route('logout') }}" style="margin-left:auto;flex-shrink:0;">
+                @csrf
+                <button type="submit" class="ba2-logout-btn" title="Keluar">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                </button>
+            </form>
         </div>
 
     </aside>
